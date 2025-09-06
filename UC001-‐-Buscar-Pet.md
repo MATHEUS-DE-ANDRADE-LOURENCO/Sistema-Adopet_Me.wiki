@@ -31,7 +31,7 @@
 | **Fluxo Alternativo** | **Ações do Ator**                         | **Ações do Sistema**                                                       |
 |-----------------------|-------------------------------------------|---------------------------------------------------------------------------|
 | **FA01 – Nenhum pet encontrado** | 1. Tutor insere critérios de busca.  | 2. Sistema informa que não há pets correspondentes.                       |
-| **FA02 – Tutor desiste do processo** | 1. Tutor sai da busca.              | 2. Sistema retorna à tela inicial.                                         |
+| **FA02 – Tutor desiste do processo** | 1. Tutor sai da busca.              | 2. Sistema retorna à tela inicial.                                        |
 
 ### Fluxos de Exceção
 
@@ -40,3 +40,6 @@
 | **FE01 – Falha de comunicação com a ONG** | 1. Tutor confirma interesse em um pet.  | 2. Sistema tenta notificar a ONG, mas falha. Apresenta mensagem de erro e orienta o tutor a tentar novamente mais tarde. |
 
 ---
+
+## Diagrama de Sequência
+
