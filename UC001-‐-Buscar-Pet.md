@@ -10,8 +10,8 @@
 | **Regras de Negócio**    | - Apenas tutores autenticados podem realizar buscas. <br> - O tutor só pode sinalizar interesse em um pet por vez.                                                          |
 | **Pré-condições**        | - Tutor deve estar autenticado na plataforma. <br> - Pets disponíveis cadastrados pela ONG devem estar ativos no sistema.                                                     |
 | **Pós-condição**         | - ONG é notificada sobre o interesse do tutor. <br> - O sistema registra o interesse para consultas futuras.                                                                |
-| **Pontos de Inclusão**   | [UC002 – Autenticar Tutor]                                                                                                                                                    |
-| **Pontos de Extensão**   | [UC003 – Filtrar Pets por Preferência]                                                                                                                                       |
+| **Pontos de Inclusão**   |                                                                                                                                                   |
+| **Pontos de Extensão**   |                                                                                                                                       |
 
 ---
 
