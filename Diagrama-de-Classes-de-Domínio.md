@@ -1,3 +1,3 @@
 # Diagrama de Classes de Domínio
 
-<img width="669" height="673" alt="image" src="https://github.com/user-attachments/assets/dbd11060-1242-4c04-b6f7-7c83cf0658b8" />
+<img width="556" height="686" alt="image" src="https://github.com/user-attachments/assets/1628b561-c4aa-4cf4-81ef-9d4ec2c9834c" />
