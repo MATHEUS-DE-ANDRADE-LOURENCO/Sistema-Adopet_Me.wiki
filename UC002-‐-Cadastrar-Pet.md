@@ -39,3 +39,6 @@
 | **Campos não preenchidos**      | 3. ONG insere dados do animal, mas não insere algum dado obrigatório | 4. Sistema informa que campos obrigatórios não foram preenchidos e não conclui o cadastro |
 
 ---
+## Diagrama de Sequência
+
+<img width="677" height="397" alt="image" src="https://github.com/user-attachments/assets/4217fb37-a8a3-489f-99b2-11d71c4546ce" />
