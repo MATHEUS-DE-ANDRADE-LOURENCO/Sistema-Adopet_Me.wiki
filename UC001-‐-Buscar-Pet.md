@@ -43,3 +43,4 @@
 
 ## Diagrama de Sequência
 
+<img width="1226" height="763" alt="image" src="https://github.com/user-attachments/assets/215463c9-a1c5-4ff2-81ca-153ec60d908f" />
